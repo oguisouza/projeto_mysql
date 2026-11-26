@@ -3,7 +3,20 @@
 Aplicação de terminal em Dart que controla produtos, lotes, vendas e
 movimentações de estoque no banco MySQL `valoto_saude`.
 
+## Conteúdo do repositório
+
+| Pasta | O que tem |
+|---|---|
+| `bin/`, `lib/` | Código da aplicação em Dart |
+| `banco/` | `valoto_saude.sql` (cria o banco, as 9 tabelas e carrega os dados) e `modelo_valoto_saude.mwb` (modelo do MySQL Workbench) |
+| `powerbi/` | `dashboard_valoto.pbix` (dashboard no Power BI Desktop) e o link do dashboard publicado no Power BI Service |
+| `documentacao/` | Diagrama de fluxo de dados e templates das telas do dashboard |
+
 ## Como rodar
+
+1. Crie o banco executando `banco/valoto_saude.sql` no MySQL (Workbench ou linha de comando).
+2. Ajuste a senha do MySQL em `lib/database.dart` ou na variável `VALOTO_DB_PASSWORD`.
+3. Rode o programa:
 
 ```powershell
 dart pub get
